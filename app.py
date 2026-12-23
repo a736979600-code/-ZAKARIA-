@@ -18,6 +18,7 @@ MODULES = {
  "purchases": ("المشتريات", ["supplier","number","amount","date"]),
  "installations": ("التركيبات", ["customer","site","team","status"]),
  "maintenance": ("الصيانة", ["customer","issue","technician","status"]),
+ "measurements": ("رفع المقاسات", ["customer","project","site","status"]),
  "invoices": ("الفواتير", ["number","customer","subtotal","vat","total"]),
  "journal": ("القيود اليومية", ["date","description","debit","credit"]),
 }
